@@ -1,0 +1,10 @@
+.part1{
+    background-image: url('./assets/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.part2{
+    background: linear-gradient(to top, #e8e8e8, #E6E6E6, #e0dcdc, #c5c5c5);
+
+}
